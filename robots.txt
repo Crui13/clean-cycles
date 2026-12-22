@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /teasoft-site.json
+
+Sitemap: https://crui13.github.io/clean-cycles/sitemap.xml
